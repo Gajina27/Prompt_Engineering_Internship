@@ -1,0 +1,9 @@
+Artificial Intelligence (AI) is a branch of computer science that focuses on creating machines capable of performing tasks that normally require human intelligence.
+
+Machine Learning is a subset of Artificial Intelligence. It allows computers to learn from data and improve their performance without being explicitly programmed.
+
+Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers to process complex data.
+
+Python is a popular programming language used in Artificial Intelligence, Machine Learning, and Deep Learning.
+
+Applications of Artificial Intelligence include healthcare, education, banking, transportation, and robotics.

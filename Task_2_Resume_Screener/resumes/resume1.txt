@@ -1,0 +1,4 @@
+Name: Arun Kumar
+Education: B.Tech IT
+Skills: Python, Java, HTML, SQL
+Experience: 2 years

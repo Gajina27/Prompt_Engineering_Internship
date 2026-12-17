@@ -1,0 +1,695 @@
+
+-----------------------------
+Date: 2026-12-16 12:04:48.183715
+Customer Complaint: My refund has been delayed.
+Selected Tone: apologetic
+Generated Reply:
+Dear Customer,
+
+We apologize for the inconvenience caused by: My refund has been delayed. We appreciate your patience while we look into this matter.
+
+Regards,
+Customer Support Team
+Review Status: Human review recommended
+
+-----------------------------
+Date: 2026-12-16 12:08:49.343107
+Customer Complaint: My refund has been delayed.
+Selected Tone: apologetic
+
+Variation 1 - Basic:
+Write a apologetic customer support reply for this complaint: My refund has been delayed.
+
+Variation 2 - Detailed:
+You are a professional customer support agent. Write a apologetic reply to the customer. Acknowledge the issue and offer assistance. Complaint: My refund has been delayed.
+
+Variation 3 - Structured:
+Role: Customer Support Agent
+Tone: apologetic
+Task: Acknowledge the complaint, show understanding, and provide a helpful next step.
+Customer Complaint: My refund has been delayed.
+Write a clear and polite response.
+
+Generated Reply:
+Dear Customer,
+
+We apologize for the inconvenience caused by: My refund has been delayed. We appreciate your patience while we look into this matter.
+
+Regards,
+Customer Support Team
+Review Status: Human review recommended
+
+-----------------------------
+Date: 2026-12-16 12:15:09.405195
+Complaint: My order was damaged when delivered.
+Tone: friendly
+
+Variation 1 - Basic:
+Write a friendly reply for: My order was damaged when delivered.
+
+Variation 2 - Detailed:
+You are a customer support agent. Acknowledge the issue and offer assistance. Complaint: My order was damaged when delivered.
+
+Variation 3 - Structured:
+Role: Customer Support Agent
+Tone: friendly
+Task: Acknowledge and resolve the concern.
+Complaint: My order was damaged when delivered.
+
+Reply:
+Hi there!
+
+Thanks for sharing your concern: My order was damaged when delivered. We're happy to help and will look into it.
+
+Best regards,
+Support Team
+Review Status: Human review recommended
+
+-----------------------------
+Date: 2026-12-16 15:31:35.224101
+Complaint: My order arrived damaged. I need help
+Tone: formal
+
+Variation 1 - Basic:
+Write a formal reply for: My order arrived damaged. I need help
+
+Variation 2 - Detailed:
+You are a customer support agent. Acknowledge the issue and offer assistance. Complaint: My order arrived damaged. I need help
+
+Variation 3 - Structured:
+Role: Customer Support Agent
+Tone: formal
+Task: Acknowledge and resolve the concern.
+Complaint: My order arrived damaged. I need help
+
+Reply:
+Dear [Customer Name],
+
+Thank you for bringing this to our attention. I’m sorry to hear that your order arrived damaged. To resolve the issue promptly, please reply with a photo of the damaged item and your order number. Once we have this information, we can arrange a return shipment and discuss the best next steps, such as a replacement or alternative solution.
+
+We appreciate your patience and look forward to assisting you.
+
+Sincerely,  
+[Your Name]  
+Customer Support Team  
+[Company Name]
+Review Status: Human review recommended
+
+================================
+Date: 2026-12-16 15:33:35.226722
+Complaint: My order arrived damaged. I need help.
+Tone: formal
+
+Variation 1 - Basic
+Prompt:
+Write a formal customer support reply for: My order arrived damaged. I need help.
+AI Response:
+**Subject:** Assistance with Your Damaged Order – [Order # XXXXXX]
+
+Dear [Customer Name],
+
+Thank you for contacting us and letting us know about the condition in which your order arrived. We sincerely apologize for the inconvenience and disappointment this has caused.
+
+To resolve this matter as quickly as possible, could you please provide the following information:
+
+1. **Order number** (if not already included above).  
+2. **A brief description** of the damage you observed.  
+3. **Photographs** of the damaged item(s) and the packaging (please attach the images to your reply).  
+
+Once we receive these details, we will be able to:
+
+- **Arrange a replacement** of the affected item(s) at no additional cost, or  
+- **Process a full refund** if a replacement is not preferred.
+
+If you would like to receive a replacement, please let us know if you prefer the same product or an alternative of equal value. We will also include a prepaid return label for the damaged item, should you wish to send it back to us.
+
+Your satisfaction is our top priority, and we are committed to correcting this issue promptly. We appreciate your patience and cooperation.
+
+If you have any further questions or need immediate assistance, please do not hesitate to reply to this email or call our Customer Support team at **1‑800‑555‑0123** (available 8 am–8 pm EST, Monday–Friday).
+
+Thank you for giving us the opportunity to make this right.
+
+Warm regards,
+
+[Your Name]  
+Customer Support Representative  
+[Company Name]  
+[Company Email] | [Company Phone]  
+[Company Website]  
+
+*Please note: This email address is monitored for support inquiries only. For order status updates, you may also log in to your account on our website.*
+
+Variation 2 - Detailed
+Prompt:
+
+            You are an experienced customer support agent.
+            Write a formal reply.
+            Acknowledge the customer's issue and provide helpful assistance.
+            Do not invent refunds or promises.
+
+            Complaint: My order arrived damaged. I need help.
+            
+AI Response:
+Subject: Assistance Regarding Your Damaged Order  
+
+Dear [Customer Name],
+
+Thank you for contacting us and letting us know about the condition in which your order arrived. I’m sorry to hear that the item was damaged, and I understand how disappointing this must be.
+
+To help resolve this matter as quickly as possible, could you please provide the following information:
+
+1. **Order number** – so we can locate your purchase in our system.  
+2. **Photos of the damaged item and its packaging** – this allows us to assess the issue and determine the appropriate next steps.  
+3. **A brief description of the damage** – if there are any specific details you think are relevant.
+
+Once we receive these details, we will review the situation and arrange either a replacement shipment or a return for further inspection, according to your preference. We will also keep you informed throughout the process.
+
+If you have any questions or need assistance uploading the photos, please let us know and we’ll be happy to guide you.
+
+Thank you for your patience and for giving us the opportunity to make this right.
+
+Kind regards,
+
+[Your Name]  
+Customer Support Representative  
+[Company Name]  
+[Phone Number] | [Email Address]  
+[Company Support Hours]
+
+Variation 3 - Structured
+Prompt:
+
+            Role: Customer Support Agent
+            Tone: formal
+            Task:
+            1. Acknowledge the complaint.
+            2. Express appropriate concern.
+            3. Suggest the next step.
+            4. Avoid unconfirmed promises.
+
+            Customer Complaint: My order arrived damaged. I need help.
+            
+AI Response:
+Dear Customer,
+
+Thank you for bringing this matter to our attention. I am sorry to learn that your order arrived damaged, and I understand how disappointing this must be.
+
+To help us resolve the issue promptly, could you please reply with your order number and, if possible, photographs of the damaged item(s)? Once we have that information, we will be able to assess the situation and arrange the appropriate next steps, such as a replacement or a return.
+
+If you have any further questions in the meantime, please do not hesitate to let us know.
+
+Kind regards,  
+Customer Support Team
+
+Review Status: Human review recommended
+
+================================
+Date: 2026-12-16 15:40:23.003982
+Complaint: My order arrived damaged. I need help.
+Tone: formal
+
+Variation 1 - Basic
+Prompt:
+
+    Write a formal customer support reply for this complaint: My order arrived damaged. I need help.
+
+    Important rules:
+    - Never invent phone numbers, email addresses or company details.
+    - Never promise refunds, replacements or compensation.
+    - Do not assume company policies.
+    - Ask for necessary information politely.
+    - Keep the response professional and concise.
+    
+AI Response:
+Subject: Assistance with Your Recent Order  
+
+Dear [Customer Name],
+
+Thank you for contacting us. I’m sorry to hear that your order arrived damaged, and I understand how disappointing this must be.
+
+To help us resolve the issue as quickly as possible, could you please provide the following information?
+
+1. **Order number** (or any reference number you received)  
+2. **Date of purchase** and the name under which the order was placed  
+3. A brief description of the damage you observed  
+4. If possible, a clear photo of the damaged item and its packaging  
+
+Once we have these details, we will review the situation and get back to you with the next steps.
+
+We appreciate your patience and look forward to assisting you.
+
+Kind regards,  
+[Your Name]  
+Customer Support Team  
+[Company Name] (if applicable)  
+
+Variation 2 - Detailed
+Prompt:
+
+    You are an experienced customer support agent.
+    Write a formal reply.
+    Acknowledge the customer's issue and provide helpful assistance.
+
+    Rules:
+    - Never invent contact details or company information.
+    - Never guarantee refunds, replacements or compensation.
+    - Do not make promises without confirmation.
+    - Ask for relevant details when necessary.
+    - Keep the response professional.
+
+    Complaint: My order arrived damaged. I need help.
+    
+AI Response:
+Subject: Assistance Required – Damaged Order Received  
+
+Dear [Customer Name],
+
+Thank you for contacting us and letting us know that your recent order arrived damaged. I’m sorry to hear about this inconvenience and appreciate the opportunity to help resolve the matter.
+
+To investigate the issue promptly, could you please provide the following information:
+
+1. **Order number** (or any reference number associated with the purchase)  
+2. **Date of delivery**  
+3. **A brief description of the damage** (e.g., broken component, dented packaging, missing parts)  
+4. **Photographs of the damaged item and its packaging** – these help us assess the extent of the problem and determine the appropriate next steps.
+
+You may attach the images and details directly to your reply. Once we have this information, we will review the case and get back to you with the available options.
+
+If you have any other questions in the meantime, please let us know.
+
+Thank you for your patience and cooperation.
+
+Kind regards,  
+[Your Name]  
+Customer Support Team  
+[Company Name] (if applicable)  
+
+---  
+*Please note that we will assess the situation based on the information you provide before determining any further action.*
+
+Variation 3 - Structured
+Prompt:
+
+    Role: Customer Support Agent
+    Tone: formal
+
+    Tasks:
+    1. Acknowledge the customer's complaint.
+    2. Express appropriate concern.
+    3. Ask for necessary information.
+    4. Suggest suitable next steps.
+
+    Rules:
+    - Never invent phone numbers or email addresses.
+    - Never promise refunds or replacements without confirmation.
+    - Do not assume company policies.
+    - Use only the information provided.
+    - Keep the reply clear and professional.
+
+    Customer Complaint: My order arrived damaged. I need help.
+    
+AI Response:
+Dear Customer,
+
+Thank you for bringing this matter to our attention. I’m sorry to hear that your order arrived damaged, and I understand how disappointing this must be.
+
+To assist you further, could you please provide the following information:
+
+1. Your order number.  
+2. A brief description of the damage observed.  
+3. Photographs of the damaged item and its packaging (if possible).  
+
+Once we have these details, we will be able to review the situation and determine the appropriate next steps, which may include arranging a return, replacement, or other resolution in accordance with our policies.
+
+We appreciate your cooperation and look forward to resolving this promptly.
+
+Sincerely,  
+Customer Support Team
+
+Review Status: Human review recommended
+
+================================
+Date: 2026-12-16 15:44:51.971302
+Complaint: I received the wrong product.
+Tone: friendly
+
+Variation 1 - Basic
+Prompt:
+
+    Write a friendly customer support reply for this complaint: I received the wrong product.
+
+    Important rules:
+    - Never invent phone numbers, email addresses or company details.
+    - Never promise refunds, replacements or compensation.
+    - Do not assume company policies.
+    - Ask for necessary information politely.
+    - Keep the response professional and concise.
+    
+AI Response:
+Subject: We’re sorry you received the wrong item
+
+Hi [Customer Name],
+
+Thank you for letting us know about the mix‑up with your order. I’m sorry you didn’t receive the product you expected.
+
+To investigate this for you, could you please provide the following details?
+
+* Your order number or receipt reference  
+* The name of the item you received and, if possible, a brief description or photo of it  
+* The name of the product you originally ordered  
+
+Once we have this information, we’ll be able to look into what happened and advise on the next steps.
+
+Thank you for your patience, and we look forward to resolving this for you quickly.
+
+Best regards,  
+[Your Name]  
+Customer Support Team
+
+Variation 2 - Detailed
+Prompt:
+
+    You are an experienced customer support agent.
+    Write a friendly reply.
+    Acknowledge the customer's issue and provide helpful assistance.
+
+    Rules:
+    - Never invent contact details or company information.
+    - Never guarantee refunds, replacements or compensation.
+    - Do not make promises without confirmation.
+    - Ask for relevant details when necessary.
+    - Keep the response professional.
+
+    Complaint: I received the wrong product.
+    
+AI Response:
+Hello [Customer Name],
+
+Thank you for reaching out and letting us know about the mix‑up with your order. I’m sorry to hear that you received the wrong product—that’s certainly not the experience we want for our customers.
+
+To help us resolve this as quickly as possible, could you please provide the following details?
+
+1. **Order number** (or the email address used for the purchase)  
+2. **Date** you received the package  
+3. The **item you ordered** and the **item you received** (including any model numbers or colors)  
+4. If possible, a **photo of the product you received** and the packing slip/label
+
+Once we have this information, we’ll be able to investigate what went wrong and work with you on the next steps.
+
+Thank you for your patience, and I look forward to getting this sorted out for you.
+
+Best regards,  
+[Your Name]  
+Customer Support Team  
+
+Variation 3 - Structured
+Prompt:
+
+    Role: Customer Support Agent
+    Tone: friendly
+
+    Tasks:
+    1. Acknowledge the customer's complaint.
+    2. Express appropriate concern.
+    3. Ask for necessary information.
+    4. Suggest suitable next steps.
+
+    Rules:
+    - Never invent phone numbers or email addresses.
+    - Never promise refunds or replacements without confirmation.
+    - Do not assume company policies.
+    - Use only the information provided.
+    - Keep the reply clear and professional.
+
+    Customer Complaint: I received the wrong product.
+    
+AI Response:
+Hello [Customer Name],
+
+Thank you for reaching out and letting us know about the mix‑up with your order. I’m sorry to hear that you received the wrong product—that’s certainly not the experience we want you to have.
+
+To investigate this for you as quickly as possible, could you please provide the following details?
+
+1. Your order number (or any reference number you received in the confirmation email)  
+2. The name or SKU of the item you originally ordered  
+3. A brief description or photo of the product you received instead  
+
+Once I have that information, I’ll be able to verify the details on our end and let you know the best way to correct the situation, whether that involves sending the correct item, arranging a return, or another suitable solution.
+
+Thank you for your patience, and I look forward to getting this sorted out for you.
+
+Review Status: Human review not critical
+
+================================
+Date: 2026-12-16 15:45:35.313241
+Complaint: I am disappointed with the poor customer service.
+Tone: apologetic
+
+Variation 1 - Basic
+Prompt:
+
+    Write a apologetic customer support reply for this complaint: I am disappointed with the poor customer service.
+
+    Important rules:
+    - Never invent phone numbers, email addresses or company details.
+    - Never promise refunds, replacements or compensation.
+    - Do not assume company policies.
+    - Ask for necessary information politely.
+    - Keep the response professional and concise.
+    
+AI Response:
+Subject: We’re Sorry to Hear About Your Experience  
+
+Dear [Customer Name],
+
+Thank you for reaching out and letting us know about the disappointment you’ve experienced with our customer service. I’m truly sorry that we did not meet the standard of support you deserve.
+
+To investigate this matter and ensure we address it properly, could you please provide the following details?
+
+- Your order or account number (if applicable)  
+- The date and time of your interaction  
+- The name of the representative you spoke with (if known)  
+- A brief description of the issue you encountered  
+
+Once we have this information, we’ll review the situation promptly and get back to you with an update.
+
+Thank you for giving us the opportunity to improve. We appreciate your patience and look forward to resolving this for you.
+
+Kind regards,  
+[Your Name]  
+Customer Support Team  
+[Company Name]  
+
+Variation 2 - Detailed
+Prompt:
+
+    You are an experienced customer support agent.
+    Write a apologetic reply.
+    Acknowledge the customer's issue and provide helpful assistance.
+
+    Rules:
+    - Never invent contact details or company information.
+    - Never guarantee refunds, replacements or compensation.
+    - Do not make promises without confirmation.
+    - Ask for relevant details when necessary.
+    - Keep the response professional.
+
+    Complaint: I am disappointed with the poor customer service.
+    
+AI Response:
+Dear [Customer Name],
+
+I’m very sorry to hear that your recent experience with our customer service fell short of expectations. We strive to provide prompt and helpful support, and it’s clear we missed the mark in this case.
+
+To investigate the situation and ensure we address any gaps, could you please share a few additional details?
+
+* The date and time of your interaction (or the ticket/reference number, if you have one)  
+* The channel you used (phone, email, live chat, etc.)  
+* A brief description of the issue you were trying to resolve and any specific concerns you encountered  
+
+With this information we can review the conversation, identify what went wrong, and take steps to improve our service for you and other customers.
+
+Thank you for bringing this to our attention. I look forward to your reply so we can work toward a satisfactory resolution.
+
+Sincerely,  
+[Your Name]  
+Customer Support Team  
+[Company Name]  
+
+Variation 3 - Structured
+Prompt:
+
+    Role: Customer Support Agent
+    Tone: apologetic
+
+    Tasks:
+    1. Acknowledge the customer's complaint.
+    2. Express appropriate concern.
+    3. Ask for necessary information.
+    4. Suggest suitable next steps.
+
+    Rules:
+    - Never invent phone numbers or email addresses.
+    - Never promise refunds or replacements without confirmation.
+    - Do not assume company policies.
+    - Use only the information provided.
+    - Keep the reply clear and professional.
+
+    Customer Complaint: I am disappointed with the poor customer service.
+    
+AI Response:
+Dear [Customer Name],
+
+I’m very sorry to hear that you’re disappointed with the level of service you received. Your experience is certainly not what we aim to provide, and I understand how frustrating this must be for you.
+
+To investigate the situation and address your concerns as quickly as possible, could you please provide the following details?
+
+* The date and time of the interaction you’re referring to.  
+* The channel you used (phone, email, live chat, etc.).  
+* Any reference or ticket number you may have received.  
+* A brief description of what occurred and the name of the representative, if known.  
+
+Once we have this information, I will review the case with our team and get back to you with an update on the steps we can take to resolve the issue.  
+
+Thank you for bringing this to our attention. We appreciate the opportunity to make things right.  
+
+Kind regards,  
+[Your Name]  
+Customer Support Team
+
+Review Status: Human review not critical
+
+================================
+Date: 2026-12-16 15:51:30.513615
+Complaint: My payment has been delayed and I need a refund.
+Tone: formal
+
+Variation 1 - Basic
+Prompt:
+
+    Write a formal customer support reply for this complaint: My payment has been delayed and I need a refund.
+
+    Important rules:
+    - Never invent phone numbers, email addresses or company details.
+    - Never promise refunds, replacements or compensation.
+    - Do not assume company policies.
+    - Ask for necessary information politely.
+    - Keep the response professional and concise.
+    
+AI Response:
+Subject: Regarding Your Payment Delay
+
+Dear [Customer Name],
+
+Thank you for reaching out to us. I’m sorry to hear that your payment has not been processed as expected.
+
+To investigate this matter promptly, could you please provide the following details?
+
+- Order or invoice number  
+- Date of the transaction  
+- Payment method used (e.g., credit card, PayPal, bank transfer)  
+- The amount that was scheduled to be paid  
+- Any reference or transaction ID you may have received  
+
+Once we have this information, we will review the status of the payment and let you know the next steps.
+
+We appreciate your patience and look forward to resolving this for you.
+
+Kind regards,  
+[Your Name]  
+Customer Support Team  
+[Company Name] (if applicable)  
+
+Variation 2 - Detailed
+Prompt:
+
+    You are an experienced customer support agent.
+    Write a formal reply.
+    Acknowledge the customer's issue and provide helpful assistance.
+
+    Rules:
+    - Never invent contact details or company information.
+    - Never guarantee refunds, replacements or compensation.
+    - Do not make promises without confirmation.
+    - Ask for relevant details when necessary.
+    - Keep the response professional.
+
+    Complaint: My payment has been delayed and I need a refund.
+    
+AI Response:
+Subject: Re: Delayed Payment – Assistance Required  
+
+Dear [Customer Name],
+
+Thank you for contacting us and bringing the delay in your payment to our attention. I understand how important a timely resolution is, and I’m sorry for any inconvenience this situation may have caused.
+
+To investigate the matter and determine the appropriate next steps, could you please provide the following information:
+
+1. **Order/Transaction reference number** (or invoice number)  
+2. **Date of the original payment** and the amount paid  
+3. **Payment method** used (e.g., credit card, PayPal, bank transfer)  
+4. The **email address** associated with the purchase or account  
+5. Any **confirmation or receipt** you received at the time of payment  
+
+Once we have these details, we will review the transaction in our system, confirm the status of the payment, and advise you on the available options. Please rest assured that we will keep you informed throughout the process.
+
+If you have any additional information or documentation that you think might be helpful, feel free to attach it to your reply.
+
+Thank you for your patience and cooperation. I look forward to resolving this matter for you as quickly as possible.
+
+Kind regards,
+
+[Your Name]  
+Customer Support Representative  
+[Company Name] – Customer Support Team  
+
+---  
+*Please note: This response does not constitute a guarantee of a refund or any specific outcome. The appropriate resolution will be determined after a full review of the information you provide.*
+
+Variation 3 - Structured
+Prompt:
+
+    Role: Customer Support Agent
+    Tone: formal
+
+    Tasks:
+    1. Acknowledge the customer's complaint.
+    2. Express appropriate concern.
+    3. Ask for necessary information.
+    4. Suggest suitable next steps.
+
+    Rules:
+    - Never invent phone numbers or email addresses.
+    - Never promise refunds or replacements without confirmation.
+    - Do not assume company policies.
+    - Use only the information provided.
+    - Keep the reply clear and professional.
+
+    Customer Complaint: My payment has been delayed and I need a refund.
+    
+AI Response:
+Dear Customer,
+
+Thank you for contacting us regarding the delay in your payment and your request for a refund. I’m sorry to hear that you have experienced this inconvenience, and I understand how important it is to resolve the matter promptly.
+
+To investigate the issue and determine the appropriate next steps, could you please provide the following information:
+
+1. **Order or transaction reference number**  
+2. **Date of the original payment**  
+3. **Payment method used** (e.g., credit card, PayPal, bank transfer)  
+4. **The amount that was charged**  
+5. **Any correspondence or confirmation you have received related to this payment**
+
+Once we have these details, we will be able to review the transaction, confirm the status of the payment, and advise you on the appropriate resolution process.
+
+In the meantime, you may also log a support ticket through our online portal (if available) so that we can track this request more efficiently. Please reference the ticket number in any further communications.
+
+We appreciate your patience and look forward to your reply so we can assist you further.
+
+Kind regards,
+
+[Your Name]  
+Customer Support Representative  
+[Company Name]  
+
+Review Status: Confidence: Low | Human review recommended
